@@ -1,0 +1,8 @@
+{
+  "name": "Bitcoin Splitter",
+  "description": "Personal Bitcoin distribution simulator for dividing a hypothetical BTC balance across multiple demo wallets using five allocation methods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
