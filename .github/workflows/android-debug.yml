@@ -38,9 +38,9 @@ jobs:
         with:
           packages: platform-tools
 
-      - name: Install Android 37 SDK
+      - name: Install Android 37.0 SDK
         run: |
-          sdkmanager "platforms;android-37" "build-tools;37.0.0"
+          sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
 
       - name: Create local debug signing key
         run: |
